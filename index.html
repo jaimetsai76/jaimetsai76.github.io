@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jaime Tsai</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Segoe UI",sans-serif;
+background:#f6f6f6;
+color:#222;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
+z-index:999;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.menu a{
+margin-left:20px;
+text-decoration:none;
+color:#222;
+font-weight:600;
+}
+
+.menu a:hover{
+color:#666;
+}
+
+.hero{
+height:650px;
+background:url('banner.jpg') center center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+margin-top:80px;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+inset:0;
+background:rgba(255,255,255,.25);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero-content h2{
+font-size:42px;
+letter-spacing:6px;
+font-weight:300;
+margin-bottom:20px;
+color:#222;
+}
+
+.hero-content p{
+font-size:24px;
+line-height:1.8;
+color:#444;
+}
+
+.hero h1{
+font-size:90px;
+color:white;
+letter-spacing:5px;
+text-shadow:0 0 20px rgba(0,0,0,.5);
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:50px 20px;
+}
+
+.profile{
+background:white;
+margin-top:-80px;
+padding:40px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.profile img{
+width:250px;
+border-radius:20px;
+}
+
+.profile-text h2{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.profile-text p{
+font-size:18px;
+line-height:1.8;
+color:#555;
+}
+
+.tags{
+margin-top:20px;
+}
+
+.tag{
+display:inline-block;
+padding:10px 18px;
+background:#efefef;
+border-radius:30px;
+margin-right:10px;
+margin-top:10px;
+}
+
+.section{
+padding:80px 0;
+}
+
+.section h2{
+font-size:40px;
+margin-bottom:30px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.contact{
+background:#111;
+color:white;
+padding:80px 20px;
+text-align:center;
+}
+
+.contact a{
+color:white;
+}
+
+footer{
+background:black;
+color:#999;
+padding:25px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:48px;
+}
+
+.profile{
+flex-direction:column;
+text-align:center;
+}
+
+.profile img{
+width:180px;
+}
+
+.menu{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+JAIME TSAI
+</div>
+
+<div class="menu">
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#music">Music</a>
+<a href="#blog">Blog</a>
+<a href="#resources">Resources</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+<section class="hero" id="home">
+</section>
+
+<div class="container">
+
+<section class="profile" id="about">
+
+<img src="avatar.jpg">
+
+<div class="profile-text">
+
+<h2>音乐 · 信仰 · AI · 成长</h2>
+
+<p>
+
+你好，我是 Jaime Tsai，来自中国贵州。
+
+钢琴教师、Jazz Piano 学习者、基督徒、AI探索者。
+
+这里记录音乐、信仰、成长与数字世界探索。
+
+<br><br>
+
+Hi, I'm Jaime Tsai from Guizhou, China.
+
+Music Teacher · Jazz Piano Learner · Christian · AI Explorer.
+
+Documenting music, faith, personal growth and technology.
+
+</p>
+
+<div class="tags">
+
+<span class="tag">Jazz Piano</span>
+<span class="tag">Christian Faith</span>
+<span class="tag">AI Exploration</span>
+<span class="tag">Lifelong Learning</span>
+<div style="margin-top:25px;">
+
+<a href="#about" class="tag">About Me</a>
+<a href="#music" class="tag">Music Journey</a>
+<a href="#blog" class="tag">Latest Blog</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="music">
+
+<h2>Music</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Jazz Piano</h3>
+<p>阿欣 Jazz Piano 学习记录。</p>
+</div>
+
+<div class="card">
+<h3>Guitar</h3>
+<p>吉他与音乐创作。</p>
+</div>
+
+<div class="card">
+<h3>Church Worship</h3>
+<p>教会敬拜与诗歌学习。</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="blog">
+
+<h2>Blog</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>AI 与未来</h3>
+<p>记录AI与数字时代思考。</p>
+</div>
+
+<div class="card">
+<h3>信仰笔记</h3>
+<p>圣经阅读与生活实践。</p>
+</div>
+
+<div class="card">
+<h3>成长日志</h3>
+<p>人生、时间与学习记录。</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="resources">
+
+<h2>Resources</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>YouTube</h3>
+<p>未来放演奏视频。</p>
+</div>
+
+<div class="card">
+<h3>Github</h3>
+<p>未来放项目与网站。</p>
+</div>
+
+<div class="card">
+<h3>Books</h3>
+<p>推荐阅读与学习资源。</p>
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<section class="contact" id="contact">
+
+<h2>Contact</h2>
+
+<br>
+
+<p>
+
+Email：
+
+<a href="mailto:caiqianmin76@gmail.com">
+
+caiqianmin76@gmail.com
+
+</a>
+
+</p>
+
+</section>
+
+<footer>
+
+© 2026 Jaime Tsai
+
+</footer>
+
+</body>
+
+</html>
